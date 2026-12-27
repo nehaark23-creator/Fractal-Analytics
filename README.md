@@ -41,7 +41,7 @@ Create a GitHub repository and record baseline results.
 - Official baseline assessment score: Not yet recorded
 
 ### Evidence
-- Jupyter Notebook: `Fractal_Week1_Practice.ipynb`
+- Jupyter Notebook: `Fractal Analytics.ipynb`
 - Python practice outputs: Available in notebook
 
 ## Evidence
