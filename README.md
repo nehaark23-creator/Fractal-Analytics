@@ -10,7 +10,7 @@ Create a GitHub repository and record baseline results.
 - Understand Python fundamentals.
 - Practise variables and data types.
 - Learn input and output operations.
-- Practise conditional statements and loops.
+- Practise conditional statements.
 - Assess my initial programming and logic skills.
 
 ## Tools
